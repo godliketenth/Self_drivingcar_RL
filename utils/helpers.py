@@ -8,7 +8,7 @@ import torch
 
 def load_config(path: str = "configs/config.yaml") -> dict:
     """Load YAML config file and return as dictionary."""
-    with open(path, "r") as f:
+    with open(path, "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
     return config
 
